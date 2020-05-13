@@ -2,6 +2,7 @@ Welcome to the ROS-Mobile wiki! Here you will find everything you need for enhan
 
 ### Table of Contents  
 [Tutorials](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/Tutorials)
+[Example Applications](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/Example-Applications)
 [ROS Master Connection](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/ROS-Master-Connection)  
 [ROS Nodes](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/ROS-Nodes)  
 [SSH Client](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/SSH-Client)
@@ -10,6 +11,4 @@ Welcome to the ROS-Mobile wiki! Here you will find everything you need for enhan
 [FAQ](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/FAQ)
 
 
-detailed overview over current applications
 detailed overview over current supported features
-technical evaluation of bandwith/data throughput, computation time, delays, etc.
