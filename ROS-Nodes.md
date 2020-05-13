@@ -26,6 +26,9 @@ The GPS node is designed for displaying the GPS position of the connected robot 
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
 
 <a name="occGrid"/>
 
@@ -33,6 +36,9 @@ The GPS node is designed for displaying the GPS position of the connected robot 
 <img align="right" width="150" src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/OccGridViz.jpg">
 <img align="right" width="150" src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/OccGridDetails.jpg">
 The Occupancy Grid Node is designed for displaying an occupancy grid map of the environment. Therefore, it subscribes to the topic specified in the details and receives a nav_msgs/OccupancyGrid message. It will then display the received occuapancy grid onto the window visualized in the Viz Tab. You can shift the displayed grid to any direction by moving a finger in the same direction and you can zoom in and out by pinching 2 or more fingers together or apart.
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -44,6 +50,9 @@ The Occupancy Grid Node is designed for displaying an occupancy grid map of the 
 <img align="right" width="150" src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/CameraViz.jpg">
 <img align="right" width="150" src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/CameraDetails.jpg">
 The Camera Node is designed for displaying camera recordings. Therefore, it subscribes to the topic specified in the details and receives a sensor_msgs/Image message. It will then display the received Image in the Viz Tab.
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
