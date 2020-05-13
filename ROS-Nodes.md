@@ -11,8 +11,8 @@ In this section we list all currently available nodes and give short examples on
 
 ## Joystick
 <p align="right">
-  <img src="/images/ShortExample01.jpg" width="125 hspace="50" />
-  <img src="/images/ShortExample02.jpg" width="125 hspace="50" />
+  <img src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/ShortExample01.jpg" width="125 hspace="50" />
+  <img src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/ShortExample02.jpg" width="125 hspace="50" />
 </p>
 The Joystick node ...
 
