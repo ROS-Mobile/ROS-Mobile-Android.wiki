@@ -9,6 +9,3 @@ Welcome to the ROS-Mobile wiki! Here you will find everything you need for enhan
 [Technical Evaluation](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/Technical-Evaluation)
 [How to contribute?](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/How-to-contribute%3F)
 [FAQ](https://github.com/ROS-Mobile/ROS-Mobile-Android/wiki/FAQ)
-
-
-detailed overview over current supported features
