@@ -3,7 +3,9 @@ In this section, we present some tutorials which will show you how to get starte
 ## Table of Contents 
 * [Differential Drive Simulation](#diffDriveSim) <br/> 
 
+
 <a name="diffDriveSim"/>
+
 ## Differential Drive Simulation
 In this tutorial we will introduce the main functionalities of ROS-Mobile using a simulated differential drive robot.
 
