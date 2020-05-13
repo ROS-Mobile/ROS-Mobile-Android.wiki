@@ -10,10 +10,10 @@ In this section we list all currently available nodes and give short examples on
 <a name="joystick"/>
 
 ## Joystick
-<p align="right">
+<img align="right">
   <img src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/ShortExample01.jpg" width="125 hspace="50" />
   <img src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/ShortExample02.jpg" width="125 hspace="50" />
-</p>
+</img>
 The Joystick node ...
 
 
