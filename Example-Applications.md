@@ -1,9 +1,8 @@
 In this section, we introduce applications domains where ROS-Mobile is currently used.
 
 ### Household Robots
-<img style="float: left;" width="200" src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/LawnMower.png">
-
-An area of increasing importance in the last decade is the field of low-cost robotics. Robots such as lawn mowers or vacuum cleaners are used ubiquitously in households and work exclusively in closed environments, e.g. on a lawn or in an apartment. We develop low cost sensors, mapping and path planning algorithms for such robots, which are tested in real garden scenarios using the ROS-Mobile application. Among other things, the joystick node and the SSH connection has been used intensively. 
+An area of increasing importance in the last decade is the field of low-cost robotics. Robots such as lawn mowers or vacuum cleaners are used ubiquitously in households and work exclusively in closed environments, e.g. on a lawn or in an <img style="float: left;" width="200" src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/LawnMower.png">
+apartment. We develop low cost sensors, mapping and path planning algorithms for such robots, which are tested in real garden scenarios using the ROS-Mobile application. Among other things, the joystick node and the SSH connection has been used intensively. 
 
 ### [A-DRZ](https://rettungsrobotik.de/)
 The A-DRZ project investigates the use of robot systems for civil terrestrial danger prevention in inhospitable
