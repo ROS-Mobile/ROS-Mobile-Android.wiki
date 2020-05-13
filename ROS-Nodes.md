@@ -12,7 +12,7 @@ In this section we list all currently available nodes and give short examples on
 ## Joystick
 <img align="right" width="150" src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/JoystickViz.jpg">
 <img align="right" width="150" src="https://github.com/ROS-Mobile/ROS-Mobile-Android/blob/master/images/JoystickDetails.jpg">
-The Joystick node is designed for teleoperational control of robotic systems. It will map the joystick position from the visualization tab to the topic specified in the details. The inherited message is thereby the `geometry_msgs/Twist`. In the details section of the joystick, you can specify to which variables of the Twist message the joystick position should be mapped. Further, the mapping dimensions can be set. To change the location of the joystick for control, simply touch the joystick button in the Viz Tab and push it around to the desired location. When thee button is released, it will automatically go back to center.
+The Joystick node is designed for teleoperational control of robotic systems. It will map the joystick position from the visualization tab to the topic specified in the details. The inherited message is thereby the _geometry_msgs/Twist_ . In the details section of the joystick, you can specify to which variables of the Twist message the joystick position should be mapped. Further, the mapping dimensions can be set. To change the location of the joystick for control, simply touch the joystick button in the Viz Tab and push it around to the desired location. When thee button is released, it will automatically go back to center.
 
 
 <a name="gps"/>
