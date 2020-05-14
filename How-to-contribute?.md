@@ -1,1 +1,25 @@
-### Add your own Nodes
+In this section, we introduce the different ways on how you can contribute to the ROS-Mobile project. There are basically three different options: You can become a full project member, you add own nodes and make a pull request or you can simply state some improvement suggestions which helps us to improve ROS-Mobile further. Each of the options requires a different level of commitment. 
+
+## Table of Contents 
+* [Become a Project Member](#projectMember) <br/> 
+* [Add your own Nodes](#addOwnNodes) <br/> 
+* [Make Improvement Suggestions](#suggestions) <br/> 
+
+
+<a name="projectMember"/>
+
+## Become a Project Member
+If you think that this is a really nice project, you have some free time and you are quite good with Java and ROS, then you might want to join our project team as a full member. Feel free to contact us.
+
+
+<a name="addOwnNodes"/>
+
+## Add your own Nodes
+If you like to add your own nodes to the app and contribute them to the project, we recommend the following procedure:<br/>
+
+
+
+
+<a name="suggestions"/>
+
+## Make Improvement Suggestions
