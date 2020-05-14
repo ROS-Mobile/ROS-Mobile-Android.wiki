@@ -16,10 +16,12 @@ If you think that this is a really nice project, you have some free time and you
 
 ## Add your own Nodes
 If you like to add your own nodes to the app and contribute them to the project, we recommend the following procedure:<br/>
-
+* Fork the repository
+* Add your nodes by ...
 
 
 
 <a name="suggestions"/>
 
 ## Make Improvement Suggestions
+
