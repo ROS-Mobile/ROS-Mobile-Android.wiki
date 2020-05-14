@@ -14,3 +14,4 @@ Let us assume we want receive video data from a high resolution camera with 720p
 <a name="dataProcessing"/>
 
 ## Data Processing: Occupancy Grid Example
+The speed of the data processing for the incoming data is highly dependend of the processing power of your mobile device. One of the most computational complex operations is the transformation of the occupancy grid message into a Bitmap for displaying the map in the Vit Tab. Depending on the size of the Occupancy Grid, this procedure might take a while.
