@@ -9,7 +9,7 @@ In this section, we discuss, amongst others, the bandwith, data throughput, the 
 
 ## Incoming Data: Camera Example
 
-
+$$ 3 = 3 $$
 
 
 <a name="dataProcessing"/>
