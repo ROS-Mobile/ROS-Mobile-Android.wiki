@@ -9,15 +9,18 @@ In this section, we introduce the different ways on how you can contribute to th
 <a name="projectMember"/>
 
 ## Become a Project Member
-If you think that this is a really nice project, you have some free time and you are quite good with Java and ROS, then you might want to join our project team as a full member. Feel free to contact us.
+If you think that this is a really nice project, you have some free time and you are quite good with Java and ROS, then you might want to join our project team as a full member. Feel free to contact us: <br/> 
+<br/> 
+rosmobile.info(at)gmail.com
+
 
 
 <a name="addOwnNodes"/>
 
 ## Add your own Nodes
 If you like to add your own nodes to the app and contribute them to the project, we recommend the following procedure:<br/>
-* Fork the repository
-* Add your nodes by ...
+* Fork the repository to your own GitHub account by hitting the fork button at the upper right corner
+* Add your own Node by adding a new folder named _nodename_ in the _app/src/main/java/com/schneewittchen/rosdandroid_ folder
 
 
 
