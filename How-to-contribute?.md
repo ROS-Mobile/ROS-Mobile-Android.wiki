@@ -31,4 +31,5 @@ You can easily orientate yourself on already existing nodes when creating the in
 <a name="suggestions"/>
 
 ## Make Improvement Suggestions
+If you found a bug, have a new feature request, require a new Node or more, feel free to add a new issue [here](https://github.com/ROS-Mobile/ROS-Mobile-Android/issues).
 
