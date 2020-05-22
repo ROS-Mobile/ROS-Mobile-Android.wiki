@@ -59,4 +59,4 @@ This policy is effective as of 2020-05-22
 
 **Contact Us**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at rosmobile.info@gmail.com.
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at rosmobile.info(at)gmail.com.
