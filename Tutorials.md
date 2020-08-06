@@ -2,6 +2,7 @@ In this section, we present some tutorials which will show you how to get starte
 
 ## Table of Contents 
 * [Differential Drive Simulation](#diffDriveSim) <br/> 
+* [Differential Drive Robot](#diffDriveRobot) <br/>
 
 
 <a name="diffDriveSim"/>
@@ -35,3 +36,23 @@ roslaunch simulation_environment apartment.launch
 * Connect to the running ROS master by inserting the computers IP-Address in the Master Tab and pushing the connect button. If the button turns into a disconnet button, you are connected!
 * Change to the Details Tab and hit the plus sign to add a joystick node. A list with details, including the Vis location, should appear. Here we can define the location and width of ourr joystick in the Viz Tab as well as the projection to the Twist message. Define the size and location of the joystick such that it suits you (e.g. x=0, y=0, width=6, height=6) and set the projection of the x-axis to (angular,z) and the projection of the y-axis to (linear,x). Make sure that the topic name for the publisher is cmd_vel.
 * Change to the Viz Tab. By moving the joystick around you send messages via the cmd_vel topic to the ROS system. The differential drive robot will react.
+
+
+<a name="diffDriveRobot"/>
+
+## Differential Drive Robot (still in work)
+
+In this tutorial, we show you how to build and setup a differential drive robot operated by ROS and controlled by our ROS-Mobile application. The tutorial is divided into three steps: Building the robot, setting up the control unit (we use a Raspberry Pi) and programming your ROS programm. We highly recommend that you start first by doing the [ROS-Gazebo tutorial](https://github.com/NRottmann/ROS_Gazebo_Tutorial).
+
+#### Required Hardware Components
+* Raspberry Pi (e.g. the 3B+ version) with 32 GB micro SD
+* ...
+
+#### Hardware Setup
+TBD
+
+#### Raspberry Pi Configuration
+A tutorial for configure our Raspberry Pi can be found [here](https://nrottmann.github.io/tutorials/raspberrypi/).
+
+#### ROS Packages
+TBD
