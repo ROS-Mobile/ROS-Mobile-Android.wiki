@@ -20,7 +20,7 @@ rosmobile.info(at)gmail.com
 ## Add your own Nodes
 If you like to add your own nodes to the app and contribute them to the project, we recommend the following procedure:<br/>
 * Fork the repository to your own GitHub account by hitting the fork button at the upper right corner.
-* Add your own Node by adding a new folder named _nodename_ in the _app/src/main/java/com/schneewittchen/rosdandroid_ folder. This will be your node folder which contains the main classes and functionalities. Add to your node folder the five java classes: _NodeNameData_, _NodeNameDetailVH_, _NodeNameNode_, _NodeNameView_, _WidgetNodeNameEntity_ <br/> 
+* Add your own Node by adding a new folder named _nodename_ in the _app/src/main/java/com/schneewittchen/rosandroid/widgets folder. This will be your node folder which contains the main classes and functionalities. Add to your node folder the five java classes: _NodeNameData_, _NodeNameDetailVH_, _NodeNameNode_, _NodeNameView_, _WidgetNodeNameEntity_ <br/> 
 You can easily orientate yourself on already existing nodes when creating the individual classes.
 * Add to the _app/src/main/res/layout_ folder a _widget_detail_nodename.xml_ for defining required details for visualization and control which have to be set by the user itself. Again, we recommend to orientate yourself on already existing .xml files when creating the detail layout.
 * Add into the array list _widget_names_ from the _app/src/main/res/values/widgets.xml_ a new item NodeName and possible other resources required by your node.
