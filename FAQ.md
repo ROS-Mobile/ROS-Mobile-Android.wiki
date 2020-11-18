@@ -5,7 +5,7 @@ _I can connect with the Master and send messages to the system but can not recei
 Make sure you set the ROS environmental variables on the host system properly:
 ```
 export ROS_IP=SYSTEM_IP
-export ROS_MASTER_URI=http://ROS_IP:11311
-export ROS_HOSTNAME=ROS_IP
+export ROS_MASTER_URI=http://$ROS_IP:11311
+export ROS_HOSTNAME=$ROS_IP
 ```
 <br/>
