@@ -14,8 +14,8 @@ export ROS_HOSTNAME=$ROS_IP
 _I have problems to receive data while I am using the WiFi hotspot of my Android device?_ <br/>
 Make yure you set the ROS environmental variables on the robot as follows:
 ```
-export ROS_IP=robot_IP                               (For Android devices this should be something like 192.168.43.???)                       
+export ROS_IP=robot_IP                       (For Android devices this should be something like 192.168.43.???)
 export ROS_MASTER_URI=http://$ROS_IP:11311
-export ROS_HOSTNAME=Cellphone_IP                     (For Android devices that should be 192.168.43.1)
+export ROS_HOSTNAME=Cellphone_IP             (For Android devices that should be 192.168.43.1)
 ```
 <br/>
