@@ -53,7 +53,7 @@ First, you have to add a new folder *name* (lowercase) in _com/schneewittchen/ro
 For example: _com/schneewittchen/rosandroid/widgets/joystick_
 
 2. **Entity class**<br>
-Create an entity class where all of the object properties will be defined. This class is responsible for saving and loading your *Type* from the storage. The class name has to be <i>NameEntity</i> extending <i>InteractionTypeEntity</i>. Additionally add a constructor with all default object values. Of cause this depends highly on the *Type* and *Interaction* you choosed.
+Create an entity class where all of the object properties will be defined. This class is responsible for saving and loading your *Type* from the storage. The class name has to be <i>NameEntity</i> extending <i>InteractionTypeEntity</i>. Additionally add a constructor with all default object values. Of course, this depends highly on the *Type* and *Interaction* you have chosen.
 
 ```
 package com.schneewittchen.rosandroid.widgets.joystick;
@@ -129,7 +129,7 @@ public class JoystickView extends PublisherWidgetView {
 ```
 
 5. **Description**<br>
-To be able to add your *Type* to your configuration, you have to tell the app, that it is existing. By adding the name and description to the _res/values/widget.xml_, the app can finally show and interact with your *Type*. Extend the string-array _*Type*_names_ with your created *Name*. Further add a description to make sure that the app user knows what your *Type* is able to do.
+To be able to add your *Type* to your configuration, you have to tell the app that it is existing. By adding the name and description to the _res/values/widget.xml_, the app can finally show and interact with your *Type*. Extend the string-array _*Type*_names_ with your created *Name*. Further, add a description to make sure that the app user knows what your *Type* is able to do.
 ```
 <!-- Joystick -->
 <string name="Joystick_description">
