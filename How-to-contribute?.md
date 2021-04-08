@@ -49,7 +49,7 @@ You have to decide if you want to create a **layer** or a **widget** (for this t
 In order to create a new widget or layer, you have to implement some basic classes to define all necessary properties. To avoid loading and execution problems, follow the naming convention. We will use *Name* in the following as a generic identifier for your widget name.
 
 1. **Folder**<br>
-First, you have to add a new folder *name*(lowercase) in _com/schneewittchen/rosandroid/widgets_.
+First, you have to add a new folder *name* (lowercase) in _com/schneewittchen/rosandroid/widgets_.
 For example: _com/schneewittchen/rosandroid/widgets/joystick_
 
 2. **Entity class**<br>
