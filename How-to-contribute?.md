@@ -37,19 +37,19 @@ Note that as of app version 2.0 widgets **and** layers exist. Here is a short de
 * A widget can be used as an independent tool to visualize different data. It has its own position and size preferences inside the Viz tab of the App.
 
 **Layer:**
-* A layer is a sub part of a "group" widget like the Viz2D widget. Its position and size is determined and controlled by its parent widget. Layers can be stacked, with the drawing hierarchy depending on the order in which they are added. That means that the first added layer will be drawn as the bottom layer in the widget.
+* A layer is a sub part of a widget like the Viz2D widget. Its position and size is determined and controlled by its parent widget. Layers can be stacked, with the drawing hierarchy depending on the order in which they are added. That means that the first added layer will be drawn as the bottom layer in the widget.
 
-So you have to decide if you want to create a **layer** or a **widget** (for this tutorial we will use *Type* as an identifier in the following). Furthermore you should define its interaction with the ROS-System. There are three different interaction possibilities for which we use the identifier *Interaction*:
+You have to decide if you want to create a **layer** or a **widget** (for this tutorial we will use *Type* as an identifier in the following). Furthermore you should define its interaction with the ROS-System. There are three different interaction possibilities for which we use the identifier *Interaction*:
 
 **Subscriber:** &nbsp;Subscribes to a topic (e.g. Map layer)<br>
 **Publisher:** &nbsp; &nbsp;Publishes to a topic (e.g. Joystick widget)<br>
 **Hidden:** &nbsp; &nbsp; &nbsp; &nbsp;Does not interact with the ROS-System in any way (e.g. Label widget)<br>
 
 #### Implementation
-In order to create a fully new widget or layer, you have to implement some basic classes to define all necessary properties. To avoid loading and execution problems, follow the naming convention. We will use *Name* in the following as a generic identifier for your widget name.
+In order to create a new widget or layer, you have to implement some basic classes to define all necessary properties. To avoid loading and execution problems, follow the naming convention. We will use *Name* in the following as a generic identifier for your widget name.
 
 1. **Folder**<br>
-Firstly you have to add a new folder *name*(lowercase) in _com/schneewittchen/rosandroid/widgets_.
+First, you have to add a new folder *name*(lowercase) in _com/schneewittchen/rosandroid/widgets_.
 For example: _com/schneewittchen/rosandroid/widgets/joystick_
 
 2. **Entity class**<br>
