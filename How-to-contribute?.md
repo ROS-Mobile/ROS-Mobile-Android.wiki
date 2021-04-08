@@ -28,7 +28,7 @@ git clone https://github.com/yourUserName/ROS-Mobile-Android.git
 
 ### Create a new widget
 
-The core of the app consists of one or multiple **configurations** created by the app based on your needs. To this configuration **multiple widgets and labels** can be added to allow **debugging, controlling or visualizing** different things, e.g. to steer a robot with a virtual joystick, view its camera output or debug data.<br>
+The core of the app consists of one or multiple **configurations** created by the app based on its needs. To this configuration **multiple widgets and labels** can be added to allow **debugging, controlling or visualizing** different things, e.g. to steer a robot with a virtual joystick, view its camera output or debug data.<br>
 
 #### Definitions
 Note that as of app version 2.0 widgets **and** layers exist. Here is a short definition:
